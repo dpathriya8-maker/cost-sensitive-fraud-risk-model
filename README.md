@@ -8,6 +8,13 @@ Decides which card payments to stop, based on how much money each choice would l
 
 `LightGBM` · `XGBoost` · `CatBoost` · `Optuna` · `SHAP` · `FastAPI`
 
+## The project in 20 seconds
+
+<p>
+<img src="docs/demo.gif" width="49%" alt="Animation: a $500 payment with a 22.6% chance of fraud. The usual rule lets it through; the money rule stops it">
+<a href="docs/poster.png"><img src="docs/poster.png" width="49%" alt="Poster: the problem, what I built and the result. Cost falls from $332K to $161K"></a>
+</p>
+
 ## The problem
 
 Only 3.5% of payments are fraud, so a model that always says "fine" is right 96.5% of the time and useless. And mistakes don't cost the same: missing a $500 fraud costs $500, while wrongly stopping a good customer costs far less.
